@@ -1,1 +1,1 @@
-# BetterBody
+# Better Body App
